@@ -1,0 +1,177 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== GLOBAL ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: linear-gradient(135deg, #256ad9, #1138a8);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* ===== MENU ===== */
+.menu {
+  padding: 25px 15px;
+}
+
+.menu h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3059c4;
+}
+
+.item {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: right; 
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.item:hover {
+  transform: translateY(-3px);
+}
+
+.item h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.price {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.item button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: #2233b2;
+  color: white;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.item button:hover {
+  background-color: #2233ae;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #ffffff;
+}
+.call-btn { background: #285dc3; }
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #515a61;
+    color: Green;
+    margin-top: 200px;
+}
+ul {
+    text-align: left;
+    margin: 0 auto 20px auto;
+    max-width: 600px;
+}
+
+
+/* ===== ABOUT ===== */
+.about {
+  background: white;
+  margin: 20px 2px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  text-align: right;
+}
+
+.about h2 {
+  color: #1e3bd1;
+  margin-bottom: 10px;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  background:  white;
+  margin: 20px 2px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 14px 10px rgba(0,0,0,0.08);
+  text-align: right;
+}
+
+.contact h2 {
+  color: #2b4cdd;
+  margin-bottom: 10px;
+}
+
+.whatsapp {
+  display: inline-block;
+  margin-top: 30px;
+  background-color:#1d30c9;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background:#2b3fc6 ;
+  color: #ffffff;
+  text-align: center;
+  padding: 60px 50px;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 768px) {
+  .menu {
+    max-width: 900px;
+    margin: auto;
+  }
+
+  .item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .item button {
+    width: auto;
+    padding: 8px 20px;
+  }
+}
